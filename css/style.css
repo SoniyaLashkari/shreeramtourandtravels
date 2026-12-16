@@ -9955,3 +9955,14 @@ textarea.form-control {
   100% {
     stroke-dasharray: 89, 200;
     stroke-dashoffset: -136px; } }
+/* Make all booking form labels clearly visible */
+
+.request-form label,
+.request-form .label,
+.premium-booking-form label,
+.contact-booking-wrapper label,
+.form-group label {
+    color: #222222 !important;
+    font-weight: 600 !important;
+    opacity: 1 !important;
+}
